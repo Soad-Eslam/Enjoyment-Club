@@ -1,0 +1,17 @@
+/* Start Footer */
+.footer {
+    background-color: #e7938e;
+    color: white;
+    padding: 30px 10px;
+    text-align: center;
+    font-size: 18px;
+    position: absolute;
+    bottom: -450px;
+    left: 0;
+    width: calc(100%);
+  }
+  .footer span {
+    font-weight: bold;
+    color: var(--main-color);
+  }
+  /* End Footer */

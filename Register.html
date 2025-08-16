@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/Register.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Enjoyment Club</title>
+  </head>
+  <body>
+    <form action="login.html" method="post">
+      <h1>Register Form</h1>
+      <div class="E-mail">
+        <div>
+          <label for="Name">Name:</label>
+          <input type="text" id="Name" required/>
+        </div>
+        <div>
+          <label for="mail">E-mail:</label>
+          <input type="text" id="mail" required/>
+        </div>
+        <div>
+          <label for="pass">Password:</label>
+          <input type="password" id="pass" minlength="4" maxlength="10" required/>
+        </div>
+      </div>
+      <div class="birthday">
+      <label id="bir">Birthday:</label>
+        <input type="date">
+      </div>
+      <div class="gen">
+        <label id="gen" for="gender" >Gender:</label>
+        <div>
+          <input type="radio" name="gender" id="gender" value="Male" required/>
+          <label for="gender">Male</label>
+        </div>
+        <div>
+          <input type="radio" name="gender" id="gender" value="Female" required/>
+          <label for="gender">Female</label>
+        </div>
+      </div>
+      <div class="person">
+        <label id="person">You are a: </label>
+        <div>
+          <input type="radio" name="person" id="person" value="Parent" required/>
+          <label for="checkbox">Parent</label>
+        </div>
+        <div>
+          <input type="radio" name="person" id="person" value="Player" required/>
+          <label for="checkbox">Player</label>
+        </div>
+      </div>
+      <div class="button">
+        <input type="submit" />
+        <input type="reset" />
+      </div>
+    </form>
+    <!-- Start Footer -->
+    <div class="footer">
+      &copy; 2022 <span>Enjoyment Club</span> All Right Reserved
+    </div>
+    <!-- End Footer  -->
+  </body>
+</html>

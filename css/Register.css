@@ -1,0 +1,91 @@
+body {
+  font-family: "Open Sans", sans-serif;
+  background-color: #46456b;
+  text-align: center;
+  color: #46456b;
+}
+::selection {
+  color: #46456b;
+  background: #e7938e;
+}
+form {
+  width: 50%;
+  height: 530px;
+  margin: auto;
+  background-color: #f7f7f6;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-top: 30px;
+}
+.E-mail {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  padding: 0px 10px;
+  margin-top: 50px;
+  align-items: center;
+}
+.E-mail div {
+  width: 50%;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+#bir , #gen , #person , .E-mail label , .button label{
+  text-align: left;
+  font-weight: 600;
+}
+.birthday ,.gen , .person{
+  display: flex;
+  justify-content: space-evenly;
+  margin: 15px auto 50px;
+  width: 80%;
+  align-items: center;
+}
+.button{
+  display: flex;
+  width: 50%;
+  justify-content:space-between;
+  margin: 30px auto;
+  align-items: center;
+}
+.button input{
+  background-color: #46456b;
+  color: #f7f7f6;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 15px;
+  border: none;
+}
+.E-mail input,
+input[type="date"] {
+  border: none;
+  color:#e7938e;
+  border: 1px solid #46456b;
+  border-radius: 5px;
+  padding: 3px;
+
+}
+.E-mail input:focus,
+input[type="date"]{
+  outline-color: #46456b;
+}
+input[type="date"]{
+  width: 200px;
+}
+/* Start Footer */
+.footer {
+  background-color:#e7938e ;
+  position: absolute;
+  color: white;
+  padding: 25px 25px;
+  text-align: center;
+  font-size: 18px;
+  bottom: 0;
+  left: 0;
+  width: calc(100% - 50px);
+}
+.footer span {
+  font-weight: bold;
+  color: #46456b;
+}
+/* End Footer */
